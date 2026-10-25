@@ -28,13 +28,13 @@ PGSS provides both ongoing security coverage and temporary security assignments,
 
 ### Armed Security Guard Services
 
-[Armed Security Guard Services](https://pgss1.com/denver-security-guard-services/) are a primary focus of PGSS. Armed officers provide a visible security presence for businesses, properties, and organizations where the assessed security risks support armed coverage.
+[Armed Security Guard Services](https://pgss1.com/armed-security-services-denver/) are a primary focus of PGSS. Armed officers provide a visible security presence for businesses, properties, and organizations where the assessed security risks support armed coverage.
 
 ### Commercial and Industry Security
 
 PGSS provides security services for a variety of commercial industries and specialized environments.
 
-- [Commercial Property Security](https://pgss1.com/denver-security-guard-services/)
+- [Commercial Property Security](https://pgss1.com/commercial-property-security-services-denver/)
 - [Retail Security and Loss Prevention](https://pgss1.com/denver-security-guard-services/)
 - [House of Worship and Religious Facility Security](https://pgss1.com/denver-security-guard-services/)
 - [Healthcare Facility Security](https://pgss1.com/denver-security-guard-services/)
@@ -51,7 +51,7 @@ PGSS also provides specialized security services for assignments requiring addit
 
 - [Executive Protection](https://pgss1.com/2026/09/03/executive-protection-denver/)
 - [Temporary Security Staffing](https://pgss1.com/temporary-security-staffing-denver/)
-- [Fire Watch Security](https://pgss1.com/denver-security-guard-services/)
+- [Fire Watch Security](https://pgss1.com/fire-watch-security-services-denver/)
 - [Eviction and Civil Standby Security](https://pgss1.com/eviction-civil-standby-security-denver/)
 - [Drone Security Services](https://pgss1.com/drone-security-services-denver-colorado/)
 
