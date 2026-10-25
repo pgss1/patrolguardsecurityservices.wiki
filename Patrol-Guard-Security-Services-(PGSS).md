@@ -6,6 +6,16 @@ PGSS serves businesses, commercial properties, houses of worship, construction s
 
 **Official Website:** [www.pgss1.com](https://pgss1.com/)
 
+Address:
+2186 S. Holly St Unit 101-B
+Denver, Co 80222
+
+Phone:
+720-432-3838
+
+Email:
+pgsshq@gmail.com
+
 ## About PGSS
 
 Patrol Guard Security Services was established to provide businesses and organizations with dependable security services, experienced personnel, and a practical approach to protecting people and property.
