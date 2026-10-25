@@ -35,15 +35,15 @@ PGSS provides both ongoing security coverage and temporary security assignments,
 PGSS provides security services for a variety of commercial industries and specialized environments.
 
 - [Commercial Property Security](https://pgss1.com/commercial-property-security-services-denver/)
-- [Retail Security and Loss Prevention](https://pgss1.com/denver-security-guard-services/)
-- [House of Worship and Religious Facility Security](https://pgss1.com/denver-security-guard-services/)
-- [Healthcare Facility Security](https://pgss1.com/denver-security-guard-services/)
-- [Construction Site Security](https://pgss1.com/denver-security-guard-services/)
-- [Warehouse and Industrial Security](https://pgss1.com/denver-security-guard-services/)
-- [Banking and Financial Institution Security](https://pgss1.com/denver-security-guard-services/)
-- [Corporate and Special Event Security](https://pgss1.com/denver-security-guard-services/)
+- [Retail Security](https://pgss1.com/retail-security-services-denver/)
+- [House of Worship and Religious Facility Security](https://pgss1.com/armed-church-security-denver/)
+- [Healthcare Facility Security](https://pgss1.com/hospital-healthcare-security-services-denver/)
+- [Construction Site Security](https://pgss1.com/construction-site-security-denver/)
+- [Warehouse and Industrial Security](https://pgss1.com/industrial-warehouse-security-services-denver/)
+- [Banking and Financial Institution Security](https://pgss1.com/bank-financial-security-services-denver/)
+- [Corporate and Special Event Security](https://pgss1.com/event-security-staffing-services-denver/)
 - [Transportation and Transit Security](https://pgss1.com/transportation-transit-security-services-colorado/)
-- [Infrastructure Security](https://pgss1.com/infrastructure-security/)
+- [Infrastructure Security](https://pgss1.com/infrastructure-security-services/)
 
 ### Specialized Security Services
 
